@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Ignore actual secret env files
+.env
+
+# But allow the example file to be tracked
+!.env.example
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Output and generated files
+outputs/
+*.pdf
+*.png
+
+# OS / IDE / Editor-specific
+.DS_Store
+.vscode/
+*.swp
